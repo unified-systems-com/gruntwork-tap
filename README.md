@@ -10,6 +10,10 @@ One type in v0: `gruntwork__gruntwork_deployment` — a Gruntwork deployment: th
 
 `specs/spec-gruntwork-v0.md` — this is a thin v0 that puts the piece on the board; the full spec interview runs when the plugin grows.
 
+## Requires
+
+tap v0.6.4 or later (`requires_tap = ">=0.6.4"`). The schema is one `0001_baseline` generated against v0.6.4; the pre-0.6 migration chain is gone, so an install from before the 0.6 reset is reloaded rather than migrated.
+
 ## Stand it up
 
 From a TAP core checkout:
