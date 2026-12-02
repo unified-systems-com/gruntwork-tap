@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.2.0](https://github.com/unified-systems-com/gruntwork-tap/compare/v0.1.2...v0.2.0) (2026-12-02)
+
+
+### ⚠ BREAKING CHANGES
+
+* reset the schema to one 0001_baseline generated against tap v0.6.4
+* move onto tap v0.6.4: floor, workflow pins, spec and README
+* drop the pre-reset migration chain ahead of the 0001_baseline
+
+### Features
+
+* drop the pre-reset migration chain ahead of the 0001_baseline ([4c78cdc](https://github.com/unified-systems-com/gruntwork-tap/commit/4c78cdcdc83c68aca713bf785aa98915ecec55a5))
+* move onto tap v0.6.4: floor, workflow pins, spec and README ([075da91](https://github.com/unified-systems-com/gruntwork-tap/commit/075da9107e1ccbbf325cf5ba8f4a10f98dd6fabc))
+* reset the schema to one 0001_baseline generated against tap v0.6.4 ([439b054](https://github.com/unified-systems-com/gruntwork-tap/commit/439b054d0f53539593628e08df2429b8a2f4c916))
+
 ## [0.1.2](https://github.com/unified-systems-com/gruntwork-tap/compare/v0.1.1...v0.1.2) (2026-11-25)
 
 
