@@ -1,5 +1,5 @@
 manifest_version = "0"
-plugin_version = "0.2.0" # x-release-please-version
+plugin_version = "0.2.1" # x-release-please-version
 requires_tap = ">=0.7.1"  # 0.7.1 is the fleet floor (tap#1760) and carries the boot-record identity block (tap#1759); 0001_baseline was generated from the models against tap v0.6.4 and depends on its tap_grid chain; 0.6.0 reset every migration chain to one baseline (tap#1397) and its schema floor preflight refuses a pre-reset chain
 slug = "gruntwork"
 name = "TAP Gruntwork"
