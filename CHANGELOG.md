@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/unified-systems-com/gruntwork-tap/compare/v0.2.0...v0.2.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* raise the tap floor to v0.7.1 (tap[#1760](https://github.com/unified-systems-com/gruntwork-tap/issues/1760)) ([47abd8c](https://github.com/unified-systems-com/gruntwork-tap/commit/47abd8c4e7ec6a6f4b7b47b70450913d8b5e942e))
+* raise the tap floor to v0.7.1 (tap[#1760](https://github.com/unified-systems-com/gruntwork-tap/issues/1760)) ([7ad40a8](https://github.com/unified-systems-com/gruntwork-tap/commit/7ad40a88baa3992768955d07c31563966d4022fa))
+
 ## [0.2.0](https://github.com/unified-systems-com/gruntwork-tap/compare/v0.1.2...v0.2.0) (2026-12-02)
 
 
