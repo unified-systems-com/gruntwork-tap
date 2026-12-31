@@ -1,6 +1,6 @@
 manifest_version = "0"
 plugin_version = "0.2.1" # x-release-please-version
-requires_tap = ">=0.7.1"  # 0.7.1 is the fleet floor (tap#1760) and carries the boot-record identity block (tap#1759); 0001_baseline was generated from the models against tap v0.6.4 and depends on its tap_grid chain; 0.6.0 reset every migration chain to one baseline (tap#1397) and its schema floor preflight refuses a pre-reset chain
+requires_tap = ">=0.10.0-rc.1"  # tap 0.10 is a breaking release: it boots fresh grids only, and it requires install.offline in boot records and at_most_one_live_per_source on edge types (unified-systems-com/tap#1760)
 slug = "gruntwork"
 name = "TAP Gruntwork"
 description = "Gruntwork infrastructure-as-code as grid vocabulary: v0 carries one outer node, the Gruntwork deployment (the account factory and infrastructure-live estate it manages), so a design can place it before anything is collected."
@@ -17,4 +17,4 @@ gruntwork__gruntwork_deployment = "tap_plugin.gruntwork.models.gruntwork_deploym
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure (empty) + self, offline, credential-free. The consumer flips self to editable."
-sha256 = "ef35ef2c22177548c1e7995a4c890116992f5e60e3e29cb95faef8db1153f35a"
+sha256 = "e2b3efbafe30917ff7c0ce6e3d4527f7e5f943f678c38b49af317af7ee382801"
