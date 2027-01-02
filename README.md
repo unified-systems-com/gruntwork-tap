@@ -12,7 +12,7 @@ One type in v0: `gruntwork__gruntwork_deployment` — a Gruntwork deployment: th
 
 ## Requires
 
-tap 0.10 (`requires_tap = ">=0.10.0-rc.1"`, the first tap 0.10 candidate. Tap 0.10 is a breaking release: it boots fresh grids only, and it requires every boot record to state `install.offline` and every edge type to state `at_most_one_live_per_source` (tap#1760)). The schema is one `0001_baseline` generated against v0.6.4; the pre-0.6 migration chain is gone, so an install from before the 0.6 reset is reloaded rather than migrated.
+tap 0.10 (`requires_tap = ">=0.10.0"`. Tap 0.10 is a breaking release: it boots fresh grids only, and it requires every boot record to state `install.offline` and every edge type to state `at_most_one_live_per_source` (tap#1760)). The schema is one `0001_baseline` generated against v0.6.4; the pre-0.6 migration chain is gone, so an install from before the 0.6 reset is reloaded rather than migrated.
 
 ## Stand it up
 
