@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1](https://github.com/unified-systems-com/gruntwork-tap/compare/v0.3.0...v0.3.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* require tap 0.10.0 ([08c519a](https://github.com/unified-systems-com/gruntwork-tap/commit/08c519a4c67161f384952b7777ee58c1a7d669f8))
+* require tap 0.10.0 ([447b67b](https://github.com/unified-systems-com/gruntwork-tap/commit/447b67b3c4bf8f915d3ec14a6759fd5f7b8affa6))
+
 ## [0.3.0](https://github.com/unified-systems-com/gruntwork-tap/compare/v0.2.1...v0.3.0) (2026-12-31)
 
 
